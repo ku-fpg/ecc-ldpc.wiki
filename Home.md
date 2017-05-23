@@ -6,7 +6,11 @@ Welcome to the ecc-ldpc wiki!
 
 ## How to run
 
-    % stack exec ...
+### Examples
+
+    % stack exec ecc-ldpc 2.2 ldpc/reference/jpl.1K/20
+
+    % stack exec ecc-ldpc 2.2 ldpc/model-0-0/jpl.1K/20
 
 ## Formats and Notes
 
