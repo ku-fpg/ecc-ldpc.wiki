@@ -15,4 +15,6 @@ Welcome to the ecc-ldpc wiki!
    * http://www.uni-kl.de/en/channel-codes/matrix-file-formats/
 
 
+ * LDPC
+    * https://cwe.ccsds.org/sls/docs/SLS-CandS/Meeting%20Materials/2008/200810.BerlinInput/NASA.LDPCgreenStuff2.pdf
 
