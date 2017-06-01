@@ -13,10 +13,10 @@ module                   | Bit | Sparse | Unboxed | Notes |
 
 ### Vector
 
-module                   | Bit | Sparse | Notes
+module                   | Bit | Sparse | Unboxed | Notes
 -------------------------|-----|--------|------
-`Data.BitVector.Sparse` | :white_check_mark: | :white_check_mark: | list of set bit
-`Data.BitVector.Word64` | :white_check_mark: | compact | vector of Word64
+`Data.BitVector.Sparse` | :white_check_mark: | :white_check_mark: | - | list of set bit
+`Data.BitVector.Word64` | :white_check_mark: | compact | :white_check_mark: | vector of Word64
 
 
 
