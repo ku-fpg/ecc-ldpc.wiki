@@ -22,6 +22,7 @@ module                   | Bit | Sparse | Unboxed | Notes |
 | :white_check_mark: | - | - | Designed to hold binary data
 | :white_check_mark: | - | :white_check_mark: | Also designed to hold binary data (likely to be more efficient than boxed)
 | :white_check_mark: | :white_check_mark: | - | Designed to hold binary data that is also sparse. This can be done in several particularly efficient ways, depending on the structure of the matrix.
+| :white_check_mark: | :white_check_mark: | :white_check_mark: | This could be very efficient. Has the potential to be very space and time efficient.
 
 ### Vector
 
