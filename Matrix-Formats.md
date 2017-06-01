@@ -40,7 +40,7 @@ For a general sparse matrix:
 
     type SparseMatrix1 a = Map (Int, Int) a
 
- 2. Edward Kmett has a [sparse matrix package](https://hackage.haskell.org/package/sparse) that uses a [Morton ordered representation](https://en.wikipedia.org/wiki/Z-order_curve)
+ 2. Edward Kmett has a [sparse matrix package](https://hackage.haskell.org/package/sparse) that uses a [Morton ordered representation](https://en.wikipedia.org/wiki/Z-order_curve). He has a [six-part series of articles](https://www.schoolofhaskell.com/user/edwardk/revisiting-matrix-multiplication) describing this.
 
 ### Vector
 
