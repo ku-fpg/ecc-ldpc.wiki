@@ -24,6 +24,20 @@ module                   | Bit | Sparse | Unboxed | Notes |
 | :white_check_mark: | :white_check_mark: | - | Designed to hold binary data that is also sparse. This can be done in several particularly efficient ways, depending on the structure of the matrix.
 | :white_check_mark: | :white_check_mark: | :white_check_mark: | This could be very efficient. Has the potential to be very space and time efficient.
 
+### Possible sparse representations
+
+For a sparse bit matrix:
+
+    type BitMatrix1 = Set (Int, Int) -- Stores locations of the 1s in the matrix
+
+For a sparse bit vector:
+
+    type BitVector1 = IntSet
+
+For a general sparse matrix:
+
+    type SparseMatrix1 a = Map (Int, Int) a
+
 ### Vector
 
 module                   | Bit | Sparse | Unboxed | Notes
