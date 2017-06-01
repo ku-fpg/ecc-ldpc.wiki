@@ -36,7 +36,11 @@ For a sparse bit vector:
 
 For a general sparse matrix:
 
+ 1.
+
     type SparseMatrix1 a = Map (Int, Int) a
+
+ 2. Edward Kmett has a [sparse matrix](https://hackage.haskell.org/package/sparse) that uses a [Morton ordered representation](https://en.wikipedia.org/wiki/Z-order_curve)
 
 ### Vector
 
