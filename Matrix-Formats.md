@@ -11,6 +11,18 @@ module                   | Bit | Sparse | Unboxed | Notes |
 `Data.Matrix.Matlab` | - | - | - | regular matrix
 `Data.Matrix.QuasiCyclic` | - | only stores every n-th row | - | -
 
+### Matrix possibilities
+
+ Bit | Sparse | Unboxed | Description |
+-----|--------|---------|-------------|
+- | - | - | A typical matrix that could hold soft (or hard) values (such as in the `matrix` package or `matrices` package)
+- | - | :white_check_mark: | An general unboxed matrix that could old soft or hard values (as in the `matrices` package)
+- | :white_check_mark: | - | There are several different sparse matrix representations (TODO: Add section detailing these
+- | :white_check_mark: | :white_check_mark: | Again, several different sparse matrix representations exist
+:white_check_mark: | - | - | Designed to hold binary data
+:white_check_mark: | - | :white_check_mark: | Also designed to hold binary data (likely to be more efficient than boxed)
+:white_check_mark: | :white_check_mark: | - | Designed to hold binary data that is also sparse. This can be done in several particularly efficient ways, depending on the structure of the matrix.
+
 ### Vector
 
 module                   | Bit | Sparse | Unboxed | Notes
