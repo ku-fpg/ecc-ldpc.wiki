@@ -8,6 +8,10 @@ Welcome to the ecc-ldpc wiki!
 
 ### Examples
 
+    % stack exec ecc-ldpc 3 ldpc/reference/jpl.1K/200/4/5
+
+This runs the reference for upto 200 iterations, with a 4/5 puncture. Expect approximately 2.93e-3 BER.
+
     % stack exec ecc-ldpc 2.2 ldpc/reference/jpl.1K/20
 
     % stack exec ecc-ldpc 2.2 ldpc/model-0-0/jpl.1K/20
