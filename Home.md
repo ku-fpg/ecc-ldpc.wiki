@@ -16,6 +16,10 @@ This runs the reference for upto 200 iterations, with a 4/5 puncture. Expect app
 
     % stack exec ecc-ldpc 2.2 ldpc/model-0-0/jpl.1024.4.5/20
 
+There is also a `-s<seed>` option, to specify a seed instead of using a random one. This is useful for repeatability, which you might want for something such as performance measurement. This uses the seed `18`:
+
+    % ecc-ldpc -s18 3 ldpc/reference/jpl.1024.4.5/200/4/5
+
 ## Formats and Notes
 
  * alist 
